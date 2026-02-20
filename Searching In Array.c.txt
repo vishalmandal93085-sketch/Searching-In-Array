@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main() {
+    int arr []={3,5,7,2,8};
+    int largest = arr[0]; // Initialize largest as the first element.
+
+// Loop through the array array to find the largest of element. 
+   for(int i=1; i<5; i++) {
+   if (arr[i]>largest) {
+   largest=arr[i];
+}
+  }
+
+// print the largest element.
+
+printf("Largest element = %d", largest);
+    return 0;
+}
